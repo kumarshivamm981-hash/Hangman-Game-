@@ -1,6 +1,5 @@
 # Hangman-Game-
 A simple text-based Hangman Game developed in Python using random, loops, strings, and lists.
-# Hangman Game
 
 ## Description
 This is a simple text-based Hangman Game developed using Python. The player has to guess a hidden word one letter at a time. The game provides a limited number of incorrect guesses, and the player wins if the complete word is guessed before running out of attempts.
